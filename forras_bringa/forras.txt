@@ -1,0 +1,74 @@
+=== MINDEN OLDAL ===
+
+Menü:
+Bejelentkezés
+Próbakör
+
+Lábléc:
+© 2026 BringaPont – Minden jog fenntartva.
+
+=== index.html ===
+
+Tekerj velünk a szabadságba!
+
+Városi, hegyi és országúti kerékpárok szakértő tanácsadással. Válaszd ki a neked valót, és próbáld ki személyesen!
+
+Foglalj próbakört!
+
+Kiemelt kerékpárok
+
+Városi Cirkáló
+149 900 Ft
+
+Hegyi Vándor
+229 900 Ft
+
+Országúti Villám
+319 900 Ft
+
+Miért legyél klubtag?
+
+Ingyenes első átvizsgálás ; 5% kedvezmény minden alkatrészre ; Elsőbbségi időpont a szervizben ; Meghívó a klubtúrákra
+
+Szervizárak
+
+Szolgáltatás | Időtartam | Ár
+Átvizsgálás | 30 perc | 4 900 Ft
+Fékbeállítás | 20 perc | 3 500 Ft
+Váltóbeállítás | 25 perc | 3 900 Ft
+Teljes szerviz | 2 óra | 19 900 Ft
+
+=== bejelentkezes.html ===
+
+Bejelentkezés
+
+E-mail cím
+Jelszó
+Maradjak bejelentkezve
+Belépés
+
+Még nem próbáltad ki a kerékpárjainkat? Foglalj próbakört!
+
+=== foglalas.html ===
+
+Próbakör foglalása
+
+Teljes név
+E-mail cím
+Telefonszám
+Dátum
+Időpont (9:00–17:00)
+Résztvevők száma (1–4)
+Milyen kerékpárt próbálnál ki?
+Városi
+Hegyi
+Országúti
+Vázméret
+S
+M
+L
+XL
+Elfogadom az adatkezelési tájékoztatót
+Időpontot foglalok
+
+Már klubtag vagy? Jelentkezz be!
